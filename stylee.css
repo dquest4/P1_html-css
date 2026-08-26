@@ -1,0 +1,12 @@
+p {
+    font-family:Arial, Helvetica, sans-serif;
+    color: #333333;
+}
+.highligth {
+    background-color:gold;
+    font-weight:bold;
+}
+#judul-utama {
+    color:darkblue;
+    text-align: center;
+}
